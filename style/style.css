@@ -1,0 +1,803 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    font-size: 14px;
+}
+
+.contenedor {
+    width: 80%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+p {
+    color: #999;
+    line-height: 1.45;
+}
+
+h2 {
+    font-size: 34px;
+    font-weight: 300;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+button, .boton, .boton-borde {
+    cursor: pointer;
+}
+
+.linea {
+    width: 64px;
+    height: 2px;
+    background-color: #ff8b38;
+    margin: 26px 0;
+}
+
+.boton, .boton-borde {
+    display: inline-block;
+    padding: 12px 25px;
+    color: white;
+}
+
+.boton {
+    background-color: #ff8b38;
+    border: 0;
+    border-radius: 3px;
+}
+
+.boton-borde {
+    border: 2px solid white;
+    padding: 10px 28px;
+}
+
+.cabecera {
+    background-color: #000;
+    padding: 20px 0;
+}
+
+.cabecera .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cabecera img {
+    width: 80px;
+    display: block;
+}
+
+.cabecera nav {
+    display: flex;
+    gap: 44px;
+}
+
+.cabecera nav a {
+    color: #ddd;
+    font-size: 13px;
+}
+
+/* Sección 1: presentación */
+.S1 {
+    background: linear-gradient(#0009, #0009), url("../assets/images/headerBg.png") center center / cover;
+    padding: 105px 0 135px;
+    color: white;
+}
+
+.S1 .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.S1-texto {
+    width: 58%;
+}
+
+.S1-logo {
+    width: 175px;
+    margin-bottom: 24px;
+}
+
+.S1 h1 {
+    font-size: 34px;
+    font-weight: 300;
+}
+
+.S1 .linea {
+    background-color: white;
+    margin: 30px 0;
+}
+
+.S1 p {
+    color: #bbb;
+    font-size: 16px;
+    font-weight: 300;
+    margin-bottom: 38px;
+}
+
+.S1-formulario {
+    width: 360px;
+    flex-shrink: 0;
+    background-color: white;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.S1-formulario h3 {
+    background-color: #f5f5f5;
+    color: #333;
+    padding: 18px 10px;
+    text-align: center;
+}
+
+.S1-formulario span {
+    color: #ff8b38;
+}
+
+.S1-campos {
+    padding: 12px 38px 45px;
+}
+
+input, textarea {
+    border: 0;
+    border-bottom: 1px solid #ddd;
+    background-color: white;
+    padding: 12px;
+    border-radius: 0;
+    color: #333;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #c5c5c5;
+    font-size: 12px;
+}
+
+.S1-campos input {
+    width: 100%;
+    margin-top: 24px;
+}
+
+.S1-formulario button {
+    width: 100%;
+    padding: 18px;
+    background-color: #ff9b51;
+    border: 0;
+    color: white;
+}
+
+/* Sección 2: redes sociales */
+.S2 {
+    padding: 20px 0;
+    border-bottom: 2px solid #ccc;
+}
+
+.S2 .contenedor, .S2-redes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.S2-texto {
+    width: 37%;
+}
+
+.S2 h3 {
+    margin-bottom: 5px;
+}
+
+.S2-redes {
+    width: 59%;
+    gap: 20px;
+}
+
+.S2-redes img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+}
+
+/* Sección 3: pestañas */
+.S3 {
+    background-color: #f5f5f5;
+    padding: 145px 0 115px;
+}
+
+.S3 .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8%;
+}
+
+.S3-pestanas {
+    flex-shrink: 0;
+}
+
+.S3-pestanas button {
+    display: block;
+    width: 112px;
+    height: 112px;
+    border: 0;
+    border-bottom: 1px solid #bbb;
+    background-color: #333;
+    color: white;
+    font-weight: bold;
+}
+
+.S3-pestanas a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 112px;
+    height: 112px;
+    border-bottom: 1px solid #bbb;
+    background-color: #333;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.S3-pestanas .S3-activa {
+    background-color: #ff8b38;
+}
+
+.S3-texto {
+    flex: 1;
+}
+
+.S3-texto h3 {
+    margin-bottom: 45px;
+}
+
+.S3-texto p {
+    margin-bottom: 20px;
+}
+
+.S3-texto .boton {
+    margin-top: 20px;
+}
+
+.S3-imagen {
+    width: 29%;
+}
+
+/* Sección 4: lista */
+.S4 {
+    padding: 105px 0 120px;
+}
+
+.S4 .contenedor, .S5 .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12%;
+}
+
+.S4-imagen, .S5-imagen {
+    width: 43%;
+}
+
+.S4-texto, .S5-texto {
+    width: 44%;
+}
+
+.S4-elemento {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    margin-top: 32px;
+}
+
+.S4-elemento img {
+    width: 40px;
+    height: 40px;
+}
+
+.S4-elemento h4 {
+    margin-bottom: 7px;
+    font-weight: normal;
+}
+
+/* Sección 5: fotografía */
+.S5 {
+    padding: 90px 0 110px;
+    background-color: #f5f5f5;
+}
+
+.S5-texto p {
+    margin-bottom: 20px;
+}
+
+/* Sección 6: características */
+.S6, .S7, .S8, .S10 {
+    text-align: center;
+    padding: 100px 0;
+}
+
+.S6 .linea, .S7 .linea, .S8 .linea, .S9 .linea, .S10 .linea {
+    margin: 26px auto;
+}
+
+.S6-columnas {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 35px;
+    margin-top: 75px;
+}
+
+.S6-columnas article {
+    min-width: 0;
+}
+
+.S6-columnas img {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 25px;
+}
+
+.S6-columnas h3 {
+    margin-bottom: 24px;
+}
+
+/* Sección 7: precios */
+.S7 {
+    background-color: #f5f5f5;
+}
+
+.S7-planes {
+    display: flex;
+    align-items: flex-end;
+    gap: 40px;
+    margin-top: 80px;
+}
+
+.S7-plan {
+    width: 33.33%;
+}
+
+.S7-plan h3 {
+    background-color: #333;
+    color: white;
+    padding: 17px;
+    border-bottom: 1px solid white;
+}
+
+.S7-precio {
+    background-color: #333;
+    color: white;
+    padding: 12px 0 20px;
+}
+
+.S7-precio strong {
+    font-size: 64px;
+    line-height: 1.15;
+}
+
+.S7-precio strong span {
+    font-size: 35px;
+}
+
+.S7-precio p {
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.S7-franja {
+    height: 5px;
+    background-color: #ff8b38;
+}
+
+.S7-popular {
+    height: auto;
+    padding: 12px 5px;
+    color: white;
+    font-weight: bold;
+}
+
+.S7-plan ul {
+    list-style: none;
+    background-color: white;
+}
+
+.S7-plan li {
+    padding: 12px 5px;
+    border-bottom: 1px solid #f5f5f5;
+    color: #999;
+    font-size: 12px;
+}
+
+/* Sección 8: opiniones */
+.S8-opiniones {
+    display: flex;
+    justify-content: space-between;
+    gap: 65px;
+    margin: 55px 25px 0;
+    text-align: left;
+}
+
+.S8-opiniones article {
+    width: 29%;
+}
+
+.S8-comentario {
+    background: url("../assets/images/textBubble.png") no-repeat left top / 100% 100%;
+    font-style: italic;
+    padding: 20px 12px 35px;
+}
+
+.S8-persona {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.S8-persona img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.S8-persona h3 {
+    margin-bottom: 5px;
+}
+
+/* Sección 9: banner */
+.S9 {
+    padding: 65px 0;
+    background: linear-gradient(#0009, #0009), url("../assets/images/bg2.png") center / cover;
+    text-align: center;
+    color: white;
+}
+
+.S9 .linea {
+    background-color: white;
+}
+
+.S9 p {
+    color: #bbb;
+    font-size: 16px;
+    margin-bottom: 32px;
+}
+
+/* Sección 10: contacto */
+.S10-campos {
+    display: flex;
+    gap: 65px;
+    margin: 65px 0 40px;
+    text-align: left;
+}
+
+.S10-datos, .S10 textarea {
+    width: 50%;
+}
+
+.S10-datos input {
+    display: block;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.S10-datos input:last-child {
+    margin-bottom: 0;
+}
+
+.S10 textarea {
+    resize: vertical;
+    min-height: 155px;
+}
+
+.pie {
+    background-color: #000;
+    text-align: center;
+    padding: 22px 0 14px;
+}
+
+.pie img {
+    width: 317px;
+    max-width: 80%;
+}
+
+.pie p {
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 900px) {
+    .contenedor {
+        width: 88%;
+    }
+
+    .cabecera nav {
+        gap: 20px;
+    }
+
+    .S1 .contenedor {
+        gap: 30px;
+    }
+
+    .S1 h1 {
+        font-size: 27px;
+    }
+
+    .S1-formulario {
+        width: 300px;
+    }
+
+    .S1 p br {
+        display: none;
+    }
+
+    .S2-redes {
+        gap: 10px;
+    }
+
+    .S2-redes img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .S3 .contenedor {
+        gap: 30px;
+    }
+
+    .S3-pestanas button {
+        width: 85px;
+        height: 95px;
+    }
+
+    .S8-opiniones {
+        gap: 25px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 650px) {
+    .cabecera .contenedor {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cabecera nav {
+        gap: 18px;
+    }
+
+    .S1, .S3, .S4, .S5, .S6, .S7, .S8, .S10 {
+        padding: 60px 0;
+    }
+
+    .S1 .contenedor, .S2 .contenedor, .S3 .contenedor,
+    .S4 .contenedor, .S5 .contenedor, .S6-columnas,
+    .S7-planes, .S8-opiniones, .S10-campos {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .S1-texto, .S1-formulario, .S2-texto, .S2-redes,
+    .S4-texto, .S5-texto, .S6-columnas article,
+    .S7-plan, .S8-opiniones article, .S10-datos, .S10 textarea {
+        width: 100%;
+    }
+
+    .S1-formulario {
+        max-width: 360px;
+    }
+
+    .S2-texto {
+        text-align: center;
+    }
+
+    .S3-pestanas {
+        display: flex;
+    }
+
+    .S3-pestanas button {
+        border-right: 1px solid #bbb;
+    }
+
+    .S3-imagen {
+        width: 65%;
+    }
+
+    .S4-imagen, .S5-imagen {
+        width: 95%;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .S7-plan {
+        max-width: 360px;
+        margin: auto;
+    }
+
+    .S8-opiniones article {
+        max-width: 300px;
+        margin: auto;
+    }
+
+    .S10-campos {
+        margin-top: 40px;
+    }
+
+    .S6-columnas {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Identificación de las normas, sin cambiar la distribución de secciones. */
+.marca {
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+    white-space: nowrap;
+}
+
+.marca span, .S1-identidad span {
+    color: #ff8b38;
+}
+
+.S1 .S1-identidad {
+    color: white;
+    font-size: 46px;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+
+.S10 a {
+    color: #a94a08;
+    text-decoration: underline;
+}
+
+.S10-aviso {
+    font-size: 12px;
+    margin-top: 24px;
+}
+
+.cabecera .contenedor {
+    gap: 25px;
+}
+
+.cabecera nav {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.S1-texto, .S3-texto, .S4-texto, .S5-texto {
+    min-width: 0;
+}
+
+/* Violeta tomado de la presentación de ISO 33000; no es un color oficial. */
+.tema33000 .linea,
+.tema33000 .boton,
+.tema33000 .S1-formulario button,
+.tema33000 .S3-pestanas .S3-activa,
+.tema33000 .S7-franja {
+    background-color: #7052b5;
+}
+
+.tema33000 .marca span,
+.tema33000 .S1-identidad span,
+.tema33000 .S1-formulario span,
+.tema33000 .S10 a {
+    color: #9777db;
+}
+
+.tema33000 .S10 a {
+    color: #63439e;
+}
+
+.tema33000 .S1 .linea,
+.tema33000 .S9 .linea {
+    background-color: white;
+}
+
+.tema33000 .S4-elemento img,
+.tema33000 .S6-columnas img {
+    filter: hue-rotate(225deg);
+}
+
+@media (max-width: 900px) {
+    .cabecera .contenedor {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* Breakpoint móvil solicitado: se aplica a ambas páginas. */
+@media (max-width: 480px) {
+    .contenedor {
+        width: 90%;
+    }
+
+    .cabecera nav {
+        gap: 14px;
+    }
+
+    .cabecera nav a {
+        font-size: 12px;
+    }
+
+    .S1 .S1-identidad {
+        font-size: 36px;
+    }
+
+    .S1 h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .S1-formulario {
+        flex-shrink: 1;
+    }
+
+    .S1-campos {
+        padding: 10px 22px 30px;
+    }
+
+    .S3-pestanas {
+        width: 100%;
+    }
+
+    .S3-pestanas a {
+        width: 33.33%;
+        height: 78px;
+        font-size: 11px;
+    }
+
+    .S6-columnas {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .S2-redes {
+        gap: 5px;
+    }
+
+    .S2-redes img {
+        width: 28px;
+        height: 28px;
+    }
+
+    .S4-elemento {
+        gap: 16px;
+    }
+
+    .S4-elemento img {
+        flex-shrink: 0;
+    }
+
+    .S8-persona h3 {
+        font-size: 18px;
+    }
+
+    .S10 input, .S10 textarea, .S1 input {
+        font-size: 16px;
+        max-width: 100%;
+    }
+}
